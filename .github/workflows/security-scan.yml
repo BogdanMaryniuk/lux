@@ -40,7 +40,7 @@ jobs:
 
   scan-python:
     name: Scan Python Dependencies
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Python 3.12.3 is unavailable on Ubuntu 26.04
     steps:
       - uses: actions/checkout@v4
 

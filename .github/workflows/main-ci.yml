@@ -39,7 +39,7 @@ jobs:
     name: Build and Test Lux
     needs: changes
     if: ${{ needs.changes.outputs.lux == 'true' }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Python 3.12.3 is unavailable on Ubuntu 26.04
     defaults:
       run:
         working-directory: lux
